@@ -1,0 +1,93 @@
+/* Resetear estilos del navegador */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Declaramos variables personalizadas para nuestra paleta de colores*/
+:root{
+    --color-principal-fondo: #fefae0;
+    --color-titulos: #96af44;
+    --color-texto: #283618;
+    --color-botones: #dda15e;
+    --fuente-principal: "Arial", serif;
+    --fuente-subtitulos: "Arial", serif;
+}
+body{
+    font-family: "Nosifer", sans-serif;
+    background-color: var(--color-principal-fondo);
+    /*justify-content: center;*/
+    text-align: center;
+    
+}
+.container{
+    max-width: 800px; /*Este es el ancho máximo en pantalla*/
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+.page-header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+#title{
+    color: blue;
+}
+h1#title{
+    color: yellow;
+}
+h1{
+    font-family: "Nosifer", sans-serif;
+    color: yellow;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* important solo debe usarse en casos extremos
+/*h1{
+    color: red !important;
+}
+    */
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color:#283618
+}
+/*Seleccionamos el párrafo */
+.page-header p{
+    margin-top: 30px;
+}
+#subtitle{
+    font-family: var(--fuente-subtitulos);
+    color: var(--color-texto);
+}
+/* Tarjeta */
+.card{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 20px; /*Espacio interno de la tarjeta */
+    margin: 25px; /* Espacio externo de la tarjeta*/
+    
+    align-items: center; /*alinea los elementos dentro del contenedor*/
+    gap:100px; /* Crear un espacio de 40px entre cada contenedor */
+}
+/* Selector de pseudoclase */
+.card:hover{
+    transform: translateY(-5px); /* Mueve 5 pixeles hacia arriba*/
+    box-shadow: 10px 5px 5px #bc6c25;
+}
+h2{
+    font-size: 4em; /* em: unidad de medida relativa*/
+}
+img{
+    width: 100%;
+    height: auto; /* Mantiene la proporción de la imagen al cambiar al ancho */
+}
+button{
+    background-color: var(--color-botones);
+    border: 1px solid black;
+    padding: 12px;
+}
